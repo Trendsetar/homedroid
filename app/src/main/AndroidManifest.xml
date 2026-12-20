@@ -72,6 +72,8 @@
             </intent-filter>
         </activity>
 
+        <activity android:name=".TulzAiActivity" android:exported="false" android:label="@string/app_name" />
+
         <activity
             android:name=".AppsActivity"
             android:exported="false"
