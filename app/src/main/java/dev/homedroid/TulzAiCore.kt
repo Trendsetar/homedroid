@@ -35,9 +35,9 @@ object TulzAiCore {
 
     /** Stable built-in role presets. Endpoints intentionally start empty. */
     fun presets(): List<Device> = listOf(
-        Device("realme-central", "Realme C25Y", ROLE_CENTRAL, ""),
-        Device("oppo-inference", "OPPO F9", ROLE_INFERENCE, ""),
-        Device("oneplus-trading", "OnePlus 7", ROLE_TRADING, ""),
+        Device("realme-central", "Realme C25Y", ROLE_CENTRAL, "http://127.0.0.1:8787"),
+        Device("oppo-inference", "OPPO F9", ROLE_INFERENCE, "http://100.64.86.0:8081"),
+        Device("oneplus-trading", "OnePlus 7", ROLE_TRADING, "http://100.85.28.36:8091"),
         Device("iphone-command", "iPhone command centre", ROLE_COMMAND, ""),
     )
 
