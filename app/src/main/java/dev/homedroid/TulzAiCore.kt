@@ -33,7 +33,7 @@ object TulzAiCore {
         val mayExecuteAutomatically: Boolean,
     )
 
-    /** Stable built-in role presets. Endpoints intentionally start empty. */
+    /** Stable built-in role presets. Known private worker endpoints are prefilled; pairing remains explicit. */
     fun presets(): List<Device> = listOf(
         Device("realme-central", "Realme C25Y", ROLE_CENTRAL, "http://127.0.0.1:8787"),
         Device("oppo-inference", "OPPO F9", ROLE_INFERENCE, "http://100.64.86.0:8081"),
