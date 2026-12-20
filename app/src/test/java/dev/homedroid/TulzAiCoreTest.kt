@@ -8,7 +8,8 @@ class TulzAiCoreTest {
         val devices = TulzAiCore.presets()
         assertEquals(4, devices.size)
         assertEquals(listOf("realme-central", "oppo-inference", "oneplus-trading", "iphone-command"), devices.map { it.id })
-        assertEquals(listOf("http://127.0.0.1:8787", "http://100.64.86.0:8081", "http://100.85.28.36:8091", ""), devices.map { it.endpoint })\n        assertTrue(devices.all { !it.paired })
+        assertEquals(listOf("http://127.0.0.1:8787", "http://100.64.86.0:8081", "http://100.85.28.36:8091", ""), devices.map { it.endpoint })
+        assertTrue(devices.all { !it.paired })
     }
 
     @Test fun endpointValidationRejectsUnsafeOrMalformedValues() {
