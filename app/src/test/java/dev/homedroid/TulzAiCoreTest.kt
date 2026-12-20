@@ -4,11 +4,11 @@ import org.junit.Assert.*
 import org.junit.Test
 
 class TulzAiCoreTest {
-    @Test fun presetsKeepEndpointsEmpty() {
+    @Test fun presetsUseKnownPrivateWorkerEndpoints() {
         val devices = TulzAiCore.presets()
         assertEquals(4, devices.size)
         assertEquals(listOf("realme-central", "oppo-inference", "oneplus-trading", "iphone-command"), devices.map { it.id })
-        assertTrue(devices.all { it.endpoint.isEmpty() && !it.paired })
+        assertEquals(listOf("http://127.0.0.1:8787", "http://100.64.86.0:8081", "http://100.85.28.36:8091", ""), devices.map { it.endpoint })\n        assertTrue(devices.all { !it.paired })
     }
 
     @Test fun endpointValidationRejectsUnsafeOrMalformedValues() {
