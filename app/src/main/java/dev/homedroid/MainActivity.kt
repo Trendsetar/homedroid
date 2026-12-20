@@ -128,6 +128,7 @@ class MainActivity : MobileActivity() {
             design.actionTile(Icon.Sparkle, getString(R.string.home_ai), getString(R.string.home_ai_body)) { DashboardActivity.open(this, "ai") },
             design.actionTile(Icon.Layers, getString(R.string.home_deploys), getString(R.string.home_deploys_body)) { DashboardActivity.open(this, "deploys") },
             design.actionTile(Icon.Nodes, getString(R.string.home_phones), getString(R.string.home_phones_body)) { DashboardActivity.open(this, "cluster") },
+            design.actionTile(Icon.Sparkle, "@ Tulz Ai", "Multi-device AI · workers · secure routing", tone = Tone.Primary) { startActivity(Intent(this, TulzAiActivity::class.java)) },
             design.actionTile(Icon.Camera, getString(R.string.home_camera), getString(R.string.home_camera_body)) { DashboardActivity.open(this, "camera") },
         ))
         val cameraGroup = design.group(page)
