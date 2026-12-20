@@ -40,7 +40,7 @@ class TulzAiActivity : MobileActivity() {
             val icon = when (device.role) {
                 TulzAiCore.ROLE_CENTRAL -> Icon.Server
                 TulzAiCore.ROLE_INFERENCE -> Icon.Sparkle
-                TulzAiCore.ROLE_TRADING -> Icon.Activity
+                TulzAiCore.ROLE_TRADING -> Icon.Bolt
                 else -> Icon.Phone
             }
             group.item(design.listRow(icon, device.displayName, detail, value = "Configure") { editDevice(device.id) }.view)
