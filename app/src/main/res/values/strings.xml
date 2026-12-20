@@ -655,4 +655,5 @@
     <string name="disclosure_install_updates_body">To update Homedroid from its dashboard, Android needs “Install unknown apps” turned on for Homedroid. Homedroid uses it only to install its own updates, which are checked against the release\'s SHA256SUMS and must be signed with the same key as this app. It installs nothing else, and Android still asks you to confirm each update. Android will open its settings next. You can turn it off at any time there.</string>
     <string name="update_allow_notification_title">Allow Homedroid updates</string>
     <string name="update_allow_notification_text">Tap to read why and open the Android setting</string>
+    <string name="tulz_ai_title">@ Tulz Ai</string>
 </resources>
